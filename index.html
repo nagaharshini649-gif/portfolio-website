@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+body {font-family: Arial; margin:0; text-align:center;}
+
+/* Navbar */
+nav {
+  background: #4a00e0;
+  color: white;
+  padding: 10px;
+}
+nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+}
+
+/* Sections */
+section {padding: 20px;}
+.card {background:#eee; margin:10px; padding:10px;}
+
+/* Dark mode */
+.dark {background:black; color:white;}
+
+/* Mobile */
+@media(max-width:600px){
+  nav {font-size:14px;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+  <a href="#">Home</a>
+  <a href="#">About</a>
+  <a href="#">Projects</a>
+  <a href="#">Contact</a>
+  <button onclick="darkMode()">🌙</button>
+</nav>
+
+<!-- Home -->
+<section>
+  <h1>Welcome to My Portfolio</h1>
+  <p>Aspiring Web Developer</p>
+</section>
+
+<!-- About -->
+<section>
+  <h2>About Me</h2>
+  <p>I am Nani, a CSE student learning web development.</p>
+</section>
+
+<!-- Projects -->
+<section>
+  <h2>Projects</h2>
+  <div class="card">Student Profile Page</div>
+  <div class="card">Login Form</div>
+</section>
+
+<!-- Contact -->
+<section>
+  <h2>Contact</h2>
+  <p>Email: nani@email.com</p>
+</section>
+
+<script>
+function darkMode(){
+  document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>
